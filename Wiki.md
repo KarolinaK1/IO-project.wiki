@@ -1,4 +1,6 @@
 Wiki do Projektu
+***
+
 1.	Menu główne
 * 	Implikacja przycisku start
 *  	Implikacja przycisku ustawienia
@@ -12,8 +14,7 @@ Wiki do Projektu
 * 	Ruch w dol
 * 	Ruch w lewo
 * 	Ruch w prawo
-* 	Implikacja ciała(obiektu)
-*       Implikacja hitbox 
+* 	Implikacja ciała(hitbox)
 * 	Implikacja wyglądu
 * 	Mozliwosc zmiany wyglądu obiektu?
 * 	Implikacja życia(konca gry?)
@@ -23,7 +24,6 @@ Wiki do Projektu
 * 	Implikacja wyglądu Backgroudu
 4.	Przeszkody
 * 	Stworzenie przeszkód
-*       Implikacja hitboxu
 * 	Implikacja ciała 
 * 	Implikacja wyglądu
 * 	Implikacja opcjonalnego ruchu
