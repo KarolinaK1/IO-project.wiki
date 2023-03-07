@@ -1,22 +1,22 @@
 Wiki do Projektu
 1.	Menu główne
 * 	Implikacja przycisku start
-* 	Implikacja przycisku ustawienia
-* * 	Opcjonalna zmiana graficzna 
-* * 	Informacja poruszania się obiektem
-* * 	Informacja o celu gry
+*  	Implikacja przycisku ustawienia
+*  	Opcjonalna zmiana graficzna 
+* 	Informacja poruszania się obiektem
+* 	Informacja o celu gry
 * 	Implikacja przycisku wyjdź
 2.	Obiekt
 * 	Implikacja ruchu
-* * 	Ruch w gore
-* * 	Ruch w dol
-* * 	Ruch w lewo
-* * 	Ruch w prawo
+* 	Ruch w gore
+* 	Ruch w dol
+* 	Ruch w lewo
+* 	Ruch w prawo
 * 	Implikacja ciała(hitboxy)
 * 	Implikacja wyglądu
-* * 	Mozliwosc zmiany wyglądu obiektu?
+* 	Mozliwosc zmiany wyglądu obiektu?
 * 	Implikacja życia
-* * 	Bazowa ilość zyc 3?
+* 	Bazowa ilość zyc 3?
 3.	Tło
 * 	Stworzenie  Background
 * 	Implikacja wyglądu Backgroudu
