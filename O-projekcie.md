@@ -15,6 +15,8 @@ Język programowania:
 C#
 
 Opis funkcjonalności:
-Zadaniem naszej aplikacji jest świetna zabawa. Jest to gra zręcznościowa, która ma być dla graczy przyjemną odskocznią od codziennych obowiązków. Gra nie posiada fabuły. Głównym jej celem jest omijanie przeszkód (jakich?) przez naciskanie klawiszy na komputerze (jakich?). Zadaniem gracza będzie przeprowadzenie (kogo/czego?) przez niekończący się tor przeszkód bez szwanku. Jeżeli jednak to się nie uda, zaczynamy grę od zera.
+W grze wcielamy się w małpę, która uciekła z zoo. Naszym zadaniem jest zdobycie jak największej ilości bananów aby przejść do kolejnego poziomu.
+Żeby nie zginąć w trakcie gry trzeba unikać wysuwających się z góry oraz z dołu przeszkód poprzez kucanie lub podskakiwanie małpy. Małpa wraz z przechodzeniem w głąb poziomu będzie zdobywać punkty. W grze można zebrać różnego rodzaju bonusy , które w zależności od koloru będą powiększać ilość zbieranych punktów przez małpę. Wraz ze zdobyciem 1000 punktów poziom będzie się zmieniał a w raz nim będą się zmieniać przeszkody oraz tło.
+Celem gry jest zdobycie jak największej ilości punktów.     
 
 
